@@ -4,7 +4,6 @@
 
 A low-power, real-time adaptive sonar transmitter payload for Autonomous Underwater Vehicles (AUVs), built entirely in Verilog on an Artix-7 FPGA with a custom R-2R DAC and analog front end.
 
-> Demo video: `<YouTube link>`  ·  Project report: `<Word document link>`
 
 ---
 

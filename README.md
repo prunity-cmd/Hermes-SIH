@@ -17,7 +17,7 @@ There is no processor in the signal path. Every sample is produced by dedicated 
 
 ## 2. Problem Statement & Solution
 
-### Problem
+## Problem
 Traditional sonar sends fixed-frequency pulses. The underwater environment changes constantly:
 - A high-frequency ping (≈500 kHz) gives sharp images but is absorbed quickly in long or muddy paths.
 - A low-frequency ping (≈100 kHz) travels far but gives blurry images.
@@ -25,7 +25,7 @@ Traditional sonar sends fixed-frequency pulses. The underwater environment chang
 
 The problem statement asks for a physical transmitter that adapts its analog waveform in real time, like a software-defined radio for sound, while staying low-power.
 
-### Solution
+## Solution
 - **Physics-driven adaptation:** Francois–Garrison absorption (salinity-aware) and Medwin sound speed are stored in on-chip ROMs. Every dial position produces a new waveform, not one of a few presets.
 - **Three modulations, switched on the fly:** LFM chirp, true exponential geometric sweep, and Barker-13 phase coding with phase flips placed on carrier zero crossings.
 - **Digital windowing:** full-length Hann, Hamming, Blackman and Tukey windows to remove edge transients and sidelobes.
